@@ -1,1 +1,1 @@
-# demo-web-app
+This repository is used to practice GitHub branching, commits, and collaboration.
